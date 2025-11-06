@@ -1,0 +1,119 @@
+/* ---------- Style global ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f2f6fc;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #007acc;
+  margin-bottom: 20px;
+}
+
+/* ---------- Container principal ---------- */
+.todo-container {
+  max-width: 500px;
+  background: white;
+  padding: 25px 30px;
+  margin: 40px auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- AddTask ---------- */
+.addtask {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.addtask input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.addtask button {
+  background-color: #007acc;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.addtask button:hover {
+  background-color: #005fa3;
+}
+
+/* ---------- Task cards ---------- */
+.task-card {
+  background-color: #f9fbff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px 15px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-card.done {
+  background-color: #e6ffe6;
+  text-decoration: line-through;
+  color: #666;
+}
+
+/* ---------- Buttons ---------- */
+.task-buttons button {
+  margin-left: 6px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.task-buttons .done-btn {
+  background-color: #22c55e;
+  color: white;
+}
+
+.task-buttons .edit-btn {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.task-buttons .done-btn:hover {
+  background-color: #16a34a;
+}
+
+.task-buttons .edit-btn:hover {
+  background-color: #d97706;
+}
+
+/* ---------- Filters ---------- */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.filter-buttons button {
+  border: 1px solid #007acc;
+  background: white;
+  color: #007acc;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-buttons button:hover {
+  background-color: #007acc;
+  color: white;
+}
